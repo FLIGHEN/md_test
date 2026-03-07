@@ -49,6 +49,6 @@ docker build -t opennlp-md .
 
 ### 2. Запуск контейнера
 
-docker run --rm -v ${PWD}\docs:/app/docs opennlp-md
+docker run --rm -v ./docs:/app/docs opennlp-md
 
 ------------------------------------------------------------------------
