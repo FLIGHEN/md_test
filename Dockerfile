@@ -7,7 +7,6 @@ RUN apt-get update \
 
 WORKDIR /app
 
-# Сначала копируем ВСЁ, что нужно для сборки пакета
 COPY pyproject.toml README.md ./
 COPY src ./src
 
